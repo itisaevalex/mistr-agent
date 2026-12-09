@@ -11,6 +11,15 @@
         "PYTHONPATH": "./mcp-servers/accuweather"
       },
       "description": "AccuWeather hourly forecast service"
+    },
+    "floo": {
+      "type": "http",
+      "name": "Floo",
+      "url": "https://api.getfloo.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${FLOO_KEY}"
+      },
+      "description": "Floo - build and run production web apps with your agent: hosting, Postgres, auth, scheduled jobs and storage, managed through MCP."
     }
   },
   "defaultServer": "accuweather"
